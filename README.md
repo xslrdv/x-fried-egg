@@ -1,5 +1,10 @@
 # 🍳 X Fried Egg
 
+![Minecraft](https://img.shields.io/badge/Minecraft-26.4.1-green?style=flat-square&logo=minecraft)
+![Mod Loader](https://img.shields.io/badge/NeoForge-26.4.1.3-beta+-orange?style=flat-square)
+![License](https://img.shields.io/badge/License-AGPL--3.0-blue?style=flat-square)
+
+
 A vanilla-friendly **Minecraft** mod for **NeoForge** that adds Fried Eggs as a useful food source throughout all stages of survival.
 
 ---
