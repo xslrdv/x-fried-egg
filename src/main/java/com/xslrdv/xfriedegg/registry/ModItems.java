@@ -20,7 +20,7 @@ public class ModItems {
     public static final DeferredItem<Item> FRIED_EGG = ITEMS.registerSimpleItem("fried_egg",
         () -> new Item.Properties().food(
             new FoodProperties.Builder()
-                .nutrition(3) // 3 eat
+                .nutrition(4) // 4 eat, 2 Drumsticks
                 .saturationModifier(2f / 3f) // 4 eat saturation, formula nutrition * saturationModifier * 2 = eat saturation
                 .build()
             )

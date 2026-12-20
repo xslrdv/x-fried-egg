@@ -1,6 +1,6 @@
 # 🍳 X Fried Egg
 
-A vanilla-friendly **Minecraft** mod for **NeoForge** that turns simple eggs into a practical *food* source and valuable consumables across all stages of survival.
+A vanilla-friendly **Minecraft** mod for **NeoForge** that adds Fried Eggs as a useful food source throughout all stages of survival.
 
 ---
 
@@ -8,7 +8,7 @@ A vanilla-friendly **Minecraft** mod for **NeoForge** that turns simple eggs int
 
 * **Fried Egg**
   * Cook regular eggs in a *Furnace*, *Blast Furnance* *Smoker*, or on a *Campfire*.
-  * Restores **4** *Nutrition* (2 Drumsticks) and **6** *Saturation*.
+  * Restores **4** *Nutrition* (2 Drumsticks) and **4** *Saturation*.
 * **Golden Fried Egg**
   * Crafted using a **Fried Egg** surrounded by *Gold Nuggets*.
   * Restores **4** *Nutrition* and **8** *Saturation*.
@@ -31,8 +31,8 @@ A vanilla-friendly **Minecraft** mod for **NeoForge** that turns simple eggs int
 
 ## 🛠️ Requirements
 
-1. **Minecraft**: `26.3`
-2. Mod Loader: **NeoForge** `26.3.0.95+`
+1. **Minecraft**: `26.4.1`
+2. Mod Loader: **NeoForge** `26.6.4.3-beta`
 
 ---
 
