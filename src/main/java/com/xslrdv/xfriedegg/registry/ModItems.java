@@ -18,13 +18,13 @@ public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(XFriedEgg.MODID);
 
     public static final DeferredItem<Item> FRIED_EGG = ITEMS.registerSimpleItem("fried_egg",
-    () -> new Item.Properties().food(
+        () -> new Item.Properties().food(
             new FoodProperties.Builder()
-                .nutrition(4) // 4 eat
-                .saturationModifier(0.75f) // 6 eat saturation, formula nutrition * saturationModifier * 2 = eat saturation
+                .nutrition(3) // 3 eat
+                .saturationModifier(2f / 3f) // 4 eat saturation, formula nutrition * saturationModifier * 2 = eat saturation
                 .build()
             )
-    );
+        );
 
     public static final DeferredItem<Item> GOLDEN_FRIED_EGG = ITEMS.registerSimpleItem("golden_fried_egg",
         () -> new Item.Properties().food(
@@ -38,7 +38,7 @@ public class ModItems {
                     new MobEffectInstance(MobEffects.REGENERATION, 100, 0) // 100 ticks ~ 5 sec
                 )))
                 .build()
-            )
+        )
     );
 
     public static final DeferredItem<Item> ENCHANTED_GOLDEN_FRIED_EGG = ITEMS.registerSimpleItem("enchanted_golden_fried_egg",
@@ -54,7 +54,7 @@ public class ModItems {
                     new MobEffectInstance(MobEffects.RESISTANCE, 1200, 0) // 1200 ticks ~ 1 min = 60 sec
                 )))
                 .build()
-            )
+        )
     );
 
 	public static void register(IEventBus bus) {

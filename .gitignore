@@ -23,7 +23,8 @@ out/
 bin/
 !**/src/**/bin/
 
-.vscode/
+.vscode/*
+!.vscode/settings.json
 
 .DS_Store
 
@@ -33,4 +34,4 @@ run/
 repo/
 !**/src/**/repo/
 
-raw-assets/
+raw_assets/
