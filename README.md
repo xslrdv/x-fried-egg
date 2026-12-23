@@ -37,7 +37,7 @@ A vanilla-friendly **Minecraft** mod for **NeoForge** that adds Fried Eggs as a 
 ## 🛠️ Requirements
 
 1. **Minecraft**: `26.4.1`
-2. Mod Loader: **NeoForge** `26.6.4.3-beta`
+2. Mod Loader: **NeoForge** `26.6.4.3-beta+`
 
 ---
 
